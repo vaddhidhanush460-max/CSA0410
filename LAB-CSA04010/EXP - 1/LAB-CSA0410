@@ -1,0 +1,23 @@
+echo "===== 1. System information (uname) ====="
+echo "Kernel name    : $(uname -s)"
+echo "Host name      : $(uname -n)"
+echo "Kernel release : $(uname -r)"
+echo "Machine type   : $(uname -m)"
+echo "All details    : $(uname -a)"
+
+echo
+echo "===== 2. Current user (whoami) ====="
+whoami
+
+echo
+echo "===== 3. System uptime (uptime) ====="
+uptime
+uptime -p
+
+echo
+echo "===== 4. Disk usage (df) ====="
+df -h
+
+echo
+echo "===== 5. Memory usage (free) ====="
+free -h
